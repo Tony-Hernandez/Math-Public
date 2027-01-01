@@ -6,4 +6,6 @@ Released manuscript **001**, [*The Redheffer Matrix Parity Problem*](preprints/T
 
 Released manuscript **002**, [*Remarks on the Redheffer Matrix Parity Problem*](preprints/Remarks-on-the-Redheffer-Matrix-Parity-Problem/README.md), in Abstract Algebra: a 15-page PDF and a manuscript README with the BibTeX citation.
 
+Corrected two typographical errors in manuscript **002**, in Proposition 3.2 and in the proof of Corollary 6.3, and replaced its PDF.
+
 The collection is licensed under the [Creative Commons Attribution 4.0 International License](LICENSE).
