@@ -1,0 +1,7 @@
+# Publication history
+
+## January 1, 2027
+
+Released manuscript **001**, [*The Redheffer Matrix Parity Problem*](preprints/The-Redheffer-Matrix-Parity-Problem/README.md), in Combinatorics: a 27-page PDF and a manuscript README with the BibTeX citation and the [arXiv:2607.08962](https://arxiv.org/abs/2607.08962) reference.
+
+The collection is licensed under the [Creative Commons Attribution 4.0 International License](LICENSE).
