@@ -8,4 +8,6 @@ Released manuscript **002**, [*Remarks on the Redheffer Matrix Parity Problem*](
 
 Corrected two typographical errors in manuscript **002**, in Proposition 3.2 and in the proof of Corollary 6.3, and replaced its PDF.
 
+Moved the remark on $\operatorname{Tr}(A_q^2)$ in manuscript **002** from after Theorem 6.1 to after the proof of Corollary 6.2, without changing its wording, and replaced the PDF.
+
 The collection is licensed under the [Creative Commons Attribution 4.0 International License](LICENSE).
